@@ -2,60 +2,21 @@
   <img src="./Capa_Portfolio_Pessoal_2026.png" width="900" alt="Portfólio - Estatística, Data Science e Business Intelligence"/>
 </p>
 
-# 👋 Olá! Eu sou Glaucio Jorge Ferreira Rosa
+# Glaucio Jorge Ferreira Rosa
 
-🎓 **Estatístico | Ciência de Dados | Business Intelligence**<br>
-📊 Estatística Aplicada, Machine Learning, modelagem preditiva e análise de dados<br>
-🎯 Desenvolvimento de soluções analíticas para apoiar decisões e resolver problemas reais
+**Estatístico | Ciência de Dados e BI para tomada de decisão**
 
-Atuo na transformação de dados em informações úteis para **análise, planejamento e tomada de decisão**, combinando fundamentos estatísticos, Ciência de Dados e ferramentas de Business Intelligence.
+Uso Estatística, Ciência de Dados e Business Intelligence para avaliar riscos, comparar alternativas e definir prioridades. Em manutenção de frotas, por exemplo, dados de inspeção ajudam a identificar quais equipamentos precisam de atenção primeiro, enquanto previsões de demanda orientam o planejamento de equipes e peças.
 
-Desenvolvo automações para coleta, validação e integração de bases de dados. Também aplico Estatística e BI à construção de indicadores e à análise de desempenho.
-
-<p align="left">
-  <img src="https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white"/>
-</p>
+Minha experiência em liderança, planejamento e gestão de recursos orienta a forma como conduzo cada análise. Começo por entender a decisão, os recursos disponíveis e as consequências de cada escolha. A partir daí, avalio o que os dados sustentam e comunico as incertezas que podem mudar a decisão.
 
 ---
 
-## 🧠 Áreas de atuação
+## Áreas de atuação
 
-### 📊 Estatística Aplicada
-
-* Análise exploratória de dados
-* Inferência estatística
-* Regressão e classificação
-* Séries temporais
-* Métodos robustos
-* Avaliação e comparação de modelos
-* Construção e interpretação de indicadores
-
-### 🤖 Ciência de Dados e Machine Learning
-
-* Modelagem preditiva
-* Feature engineering
-* Classificação e regressão
-* Seleção e avaliação de modelos
-* Análise de desempenho e definição de pontos de corte
-* Construção de pipelines analíticos
-* Aplicação de modelos a problemas reais
-
-### 📈 Business Intelligence e apoio à decisão
-
-* Desenvolvimento de KPIs
-* Dashboards e relatórios gerenciais
-* Análise de desempenho
-* Segmentação e perfil de clientes
-* Análise de funil e conversão
-* Transformação de dados em informação para tomada de decisão
-
-### 💻 Tecnologias
-
-**R · Python · SQL · Power BI · Excel · Git/GitHub · Quarto**
+- **Estatística aplicada.** Investigo padrões e diferenças, estimo tendências e interpreto a incerteza dos resultados com métodos de inferência, regressão e séries temporais.
+- **Ciência de Dados e Machine Learning.** Desenvolvo e avalio modelos de previsão e classificação. Na escolha de um ponto de corte, considero o impacto de deixar um caso relevante passar e o custo de agir sobre um falso alerta.
+- **Business Intelligence.** Defino indicadores e desenvolvo painéis para acompanhar desempenho, localizar gargalos e apoiar decisões operacionais e comerciais.
 
 ---
 
@@ -63,25 +24,17 @@ Desenvolvo automações para coleta, validação e integração de bases de dado
 
 ## 🚚 [FrotaIA — Classificação Inteligente de Conservação de Frota](https://github.com/GJFR71/frotaia-classificacao-frota)
 
-MVP desenvolvido para apoiar decisões relacionadas à manutenção e conservação de frotas a partir de dados de inspeção.
-
-**Aplicações:** classificação de condição, identificação de padrões operacionais e apoio à priorização de manutenção.
+Protótipo que classifica a condição dos equipamentos a partir de inspeções. A avaliação ajuda a priorizar a manutenção, planejar a compra de peças e identificar casos que podem exigir restrição de uso.
 
 **Técnicas:** Random Forest, regras de negócio, análise de erros, importância de variáveis, IA Generativa local e storytelling analítico.
-
-📌 **Destaque:** transforma registros de inspeção de componentes em informação gerencial para apoiar decisões sobre manutenção, aquisição de peças e restrição de uso.
 
 ---
 
 ## 🏢 [Radar Empresarial — Análise de Risco e Dados Empresariais](https://github.com/GJFR71/radar-empresarial)
 
-Projeto de engenharia e análise de dados empresariais desenvolvido a partir da integração de grandes bases públicas.
-
-O projeto estrutura pipelines para ingestão, tratamento, validação e integração de informações da **PGFN e do CNPJ**, criando uma base analítica para investigação de características empresariais e desenvolvimento de modelos preditivos.
+Integra dados públicos da **PGFN e do CNPJ** para analisar perfis empresariais, investigar padrões associados ao endividamento e criar uma base para estudos de risco e modelos preditivos.
 
 **Técnicas:** Python, SQL, DuckDB, engenharia de dados, validação de bases, feature engineering, regressão logística e Machine Learning.
-
-📌 **Destaque:** integra dados originalmente dispersos e de grande volume para transformá-los em uma estrutura analítica voltada à identificação de padrões e apoio à decisão.
 
 ---
 
@@ -89,7 +42,7 @@ O projeto estrutura pipelines para ingestão, tratamento, validação e integra�
 
 Projeto de análise preditiva aplicado a dados de saúde, com foco na identificação de gestantes com maior risco de ocorrência de baixo peso ao nascer.
 
-Foram comparadas diferentes abordagens de Machine Learning, com atenção não apenas ao desempenho estatístico, mas também à utilidade prática do modelo.
+Comparei modelos e pontos de corte para avaliar quantos casos de risco poderiam ser identificados e como essa escolha afeta a quantidade de alertas.
 
 **Técnicas:** Elastic Net, Random Forest, XGBoost, Ridge, Lasso, ROC, Lift, criação de KPIs e ajuste estratégico do ponto de corte.
 
@@ -103,7 +56,7 @@ Modelo de regressão logística desenvolvido para estimar a probabilidade de ade
 
 **Técnicas:** análise exploratória, regressão logística, seleção de variáveis, curva ROC, estatística KS, Lift e otimização do ponto de corte.
 
-📌 **Destaque:** aplicação da modelagem estatística não apenas para classificação, mas também para direcionamento de ações comerciais.
+📌 **Decisão apoiada.** Priorizar os contatos da campanha com base na probabilidade estimada de adesão.
 
 ---
 
@@ -133,17 +86,15 @@ Pesquisa acadêmica sobre estratégias para o ensino de Estatística na Educaç�
 * **Pós-graduação em Inteligência Artificial e Computacional**
 * **MBA em Inteligência Artificial aplicada a negócios**
 
-Minha trajetória profissional anterior também inclui ampla experiência em **liderança, planejamento, gestão de recursos e acompanhamento de desempenho**, conhecimentos que hoje complemento com Estatística, Ciência de Dados e Business Intelligence.
-
 ---
 
 # 🎯 Como trabalho com dados
 
-Mais do que aplicar algoritmos ou construir dashboards, procuro estruturar a análise a partir do problema que precisa ser resolvido.
+1. **Defino a decisão.** Identifico quem vai usar a análise, qual ação está em jogo e quais critérios orientam a escolha.
+2. **Avalio os dados e as alternativas.** Verifico a qualidade das fontes, seleciono o método adequado e comparo os resultados com métricas ligadas ao problema.
+3. **Comunico as implicações.** Explico o que os resultados sustentam, onde há incerteza e quais indicadores podem acompanhar a decisão depois de implementada.
 
-**Problema → Dados → Análise → Modelo → Interpretação → Decisão**
-
-O objetivo é produzir soluções que sejam tecnicamente consistentes, compreensíveis e úteis para quem precisa tomar decisões.
+Uso **R, Python, SQL, Power BI, Excel, Git/GitHub e Quarto** ao longo desse trabalho. A automação dá consistência à coleta e à atualização dos dados usados nas análises.
 
 ---
 
