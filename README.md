@@ -2,21 +2,11 @@
   <img src="./Capa_Portfolio_Pessoal_2026.png" width="900" alt="Portfólio - Estatística, Data Science e Business Intelligence"/>
 </p>
 
-# Glaucio Jorge Ferreira Rosa
+# Glaucio Jorge Ferreira Rosa | Estatístico
 
-**Estatístico | Ciência de Dados e BI para tomada de decisão**
+Trabalho com análise de dados para apoiar decisões de gestão. Uso Estatística e BI para entender o que explica um resultado, antecipar riscos e identificar onde vale concentrar recursos.
 
-Uso Estatística, Ciência de Dados e Business Intelligence para avaliar riscos, comparar alternativas e definir prioridades. Em manutenção de frotas, por exemplo, dados de inspeção ajudam a identificar quais equipamentos precisam de atenção primeiro, enquanto previsões de demanda orientam o planejamento de equipes e peças.
-
-Minha experiência em liderança, planejamento e gestão de recursos orienta a forma como conduzo cada análise. Começo por entender a decisão, os recursos disponíveis e as consequências de cada escolha. A partir daí, avalio o que os dados sustentam e comunico as incertezas que podem mudar a decisão.
-
----
-
-## Áreas de atuação
-
-- **Estatística aplicada.** Investigo padrões e diferenças, estimo tendências e interpreto a incerteza dos resultados com métodos de inferência, regressão e séries temporais.
-- **Ciência de Dados e Machine Learning.** Desenvolvo e avalio modelos de previsão e classificação. Na escolha de um ponto de corte, considero o impacto de deixar um caso relevante passar e o custo de agir sobre um falso alerta.
-- **Business Intelligence.** Defino indicadores e desenvolvo painéis para acompanhar desempenho, localizar gargalos e apoiar decisões operacionais e comerciais.
+Minha experiência em liderança, planejamento e gestão de recursos influencia as perguntas que faço aos dados. Quando um indicador muda, quero entender o que pode explicar a mudança e se há evidência suficiente para agir. Quando avalio uma previsão, considero o que se ganha ao acertar e quais são as consequências de errar.
 
 ---
 
@@ -77,6 +67,14 @@ Pesquisa acadêmica sobre estratégias para o ensino de Estatística na Educaç�
 **Temas:** educação estatística, etnomatemática, metodologias ativas e letramento estatístico.
 
 📌 **Destaque:** aplicação da Estatística também como instrumento para compreensão crítica de informações e exercício da cidadania.
+
+---
+
+## Áreas de atuação
+
+- **Estatística aplicada.** Investigo padrões e diferenças, estimo tendências e interpreto a incerteza dos resultados com métodos de inferência, regressão e séries temporais.
+- **Ciência de Dados e Machine Learning.** Desenvolvo e avalio modelos de previsão e classificação. Na escolha de um ponto de corte, considero o impacto de deixar um caso relevante passar e o custo de agir sobre um falso alerta.
+- **Business Intelligence.** Defino indicadores e desenvolvo painéis para acompanhar desempenho, localizar gargalos e apoiar decisões operacionais e comerciais.
 
 ---
 
