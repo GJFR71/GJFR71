@@ -40,36 +40,6 @@ Comparei modelos e pontos de corte para avaliar quantos casos de risco poderiam 
 
 ---
 
-## 📈 [Previsão de Adesão a Campanhas Bancárias](https://github.com/GJFR71/Reg_Log_Campanha_Bankc)
-
-Modelo de regressão logística desenvolvido para estimar a probabilidade de adesão de clientes a uma campanha bancária.
-
-**Técnicas:** análise exploratória, regressão logística, seleção de variáveis, curva ROC, estatística KS, Lift e otimização do ponto de corte.
-
-📌 **Decisão apoiada.** Priorizar os contatos da campanha com base na probabilidade estimada de adesão.
-
----
-
-## 🔧 [Previsão de Manutenção — Motores e Bombas](https://github.com/GJFR71/Previsao_manutencao_motores)
-
-Aplicação de séries temporais para previsão da demanda de manutenção de equipamentos.
-
-**Técnicas:** ETS, médias móveis, análise temporal e avaliação preditiva por MAE, RMSE e MAPE.
-
-📌 **Destaque:** utilização de modelos de previsão como apoio ao planejamento de manutenção e alocação de recursos.
-
----
-
-## 📚 [Ensino de Estatística na Educação de Jovens e Adultos](https://github.com/GJFR71/Ensino_Estatistica_EJA)
-
-Pesquisa acadêmica sobre estratégias para o ensino de Estatística na Educação de Jovens e Adultos, posteriormente publicada em periódico científico.
-
-**Temas:** educação estatística, etnomatemática, metodologias ativas e letramento estatístico.
-
-📌 **Destaque:** aplicação da Estatística também como instrumento para compreensão crítica de informações e exercício da cidadania.
-
----
-
 ## Áreas de atuação
 
 - **Estatística aplicada.** Investigo padrões e diferenças, estimo tendências e interpreto a incerteza dos resultados com métodos de inferência, regressão e séries temporais.
