@@ -10,7 +10,7 @@
 
 Atuo na transformação de dados em informações úteis para **análise, planejamento e tomada de decisão**, combinando fundamentos estatísticos, Ciência de Dados e ferramentas de Business Intelligence.
 
-Atualmente, também sou **mestrando em Ciência da Computação**, desenvolvendo pesquisa na área de processamento de imagens, com foco na **calibração estatística de parâmetros para pré-processamento de imagens de ultrassom mamário**.
+Desenvolvo automações para coleta, validação e integração de bases de dados. Também aplico Estatística e BI à construção de indicadores e à análise de desempenho.
 
 <p align="left">
   <img src="https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white"/>
@@ -127,27 +127,8 @@ Pesquisa acadêmica sobre estratégias para o ensino de Estatística na Educaç�
 
 ---
 
-# 🔬 Pesquisa acadêmica
-
-Atualmente desenvolvo pesquisa de **Mestrado em Ciência da Computação**, envolvendo Estatística e processamento de imagens.
-
-### Calibração estatística de parâmetro para pré-processamento de imagens de ultrassom mamário
-
-A pesquisa investiga uma estratégia estatística reprodutível para seleção de um parâmetro global de filtragem, buscando equilibrar:
-
-* redução de ruído;
-* preservação de estruturas;
-* contraste entre regiões;
-* manutenção de bordas;
-* desempenho em tarefas posteriores de segmentação.
-
-O trabalho combina **Estatística Aplicada, otimização, processamento digital de imagens e avaliação quantitativa de desempenho**.
-
----
-
 # 🎓 Formação e desenvolvimento
 
-* **Mestrado em Ciência da Computação** — em andamento
 * **Graduação em Estatística**
 * **Pós-graduação em Inteligência Artificial e Computacional**
 * **MBA em Inteligência Artificial aplicada a negócios**
