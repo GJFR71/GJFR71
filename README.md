@@ -12,19 +12,17 @@ Minha experiência em liderança, planejamento e gestão de recursos influencia 
 
 # 📂 Projetos em destaque
 
+## 📈 [Priorização Comercial por Probabilidade de Conversão (R1 → R2)](https://github.com/GJFR71/sales-funnel-conversion-model)
+
+Usei regressão logística para estimar quais oportunidades tinham maior chance de avançar da primeira para a segunda reunião e ajudar o time comercial a priorizar o acompanhamento. No conjunto de teste, **88,8%** das oportunidades na faixa de alta propensão avançaram, ante **8,1%** na faixa de baixa propensão.
+
+---
+
 ## 🚚 [FrotaIA — Classificação Inteligente de Conservação de Frota](https://github.com/GJFR71/frotaia-classificacao-frota)
 
 Protótipo que classifica a condição dos equipamentos a partir de inspeções. A avaliação ajuda a priorizar a manutenção, planejar a compra de peças e identificar casos que podem exigir restrição de uso.
 
 **Técnicas:** Random Forest, regras de negócio, análise de erros, importância de variáveis, IA Generativa local e storytelling analítico.
-
----
-
-## 🏢 [Radar Empresarial — Análise de Risco e Dados Empresariais](https://github.com/GJFR71/radar-empresarial)
-
-Integra dados públicos da **PGFN e do CNPJ** para analisar perfis empresariais, investigar padrões associados ao endividamento e criar uma base para estudos de risco e modelos preditivos.
-
-**Técnicas:** Python, SQL, DuckDB, engenharia de dados, validação de bases, feature engineering, regressão logística e Machine Learning.
 
 ---
 
