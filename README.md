@@ -70,8 +70,9 @@ Comparação de modelos de previsão para estimar a demanda de serviços e subsi
 
 `R` · `ETS` · `Séries temporais`
 
-## Experiência recente com automação e dados em produção
+## Experiência recente com IA, automação e dados em produção
 
+- Desenvolvimento e implantação de agentes de Inteligência Artificial para coordenar automações, acompanhar execuções, interpretar resultados e apoiar o diagnóstico de falhas, com supervisão, rastreabilidade e controle de custos.
 - Desenvolvimento de rotinas automatizadas para coleta, tratamento, integração e atualização de bases de dados.
 - Processamento de grandes volumes de dados e preparação de bases analíticas para inteligência comercial.
 - Implantação de automações em ambiente Linux e Google Cloud, com Docker, agendamento, monitoramento e registros de execução.
