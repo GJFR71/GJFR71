@@ -10,6 +10,17 @@ Transformo dados em informações úteis para a tomada de decisão, integrando E
 
 Atualmente, atuo com inteligência comercial, integração e automação de dados, análise estatística e desenvolvimento de soluções que aplicam Inteligência Artificial a processos de negócio. Meu trabalho vai da coleta e validação das informações à modelagem, disponibilização dos dados e acompanhamento dos resultados.
 
+## Experiência recente com IA, automação e dados em produção
+
+- Desenvolvimento e implantação de agentes de Inteligência Artificial para coordenar automações, acompanhar execuções, interpretar resultados e apoiar o diagnóstico de falhas, com supervisão, rastreabilidade e controle de custos.
+- Desenvolvimento de rotinas automatizadas para coleta, tratamento, integração e atualização de bases de dados.
+- Processamento de grandes volumes de dados e preparação de bases analíticas para inteligência comercial.
+- Implantação de automações em ambiente Linux e Google Cloud, com Docker, agendamento, monitoramento e registros de execução.
+- Organização do armazenamento em nuvem, versionamento e validação das entregas.
+- Coordenação de rotinas independentes, com controle de execução, acompanhamento de resultados e notificações.
+
+Os projetos corporativos são mantidos em repositórios privados, respeitando a confidencialidade dos dados e processos internos.
+
 ## Áreas de atuação
 
 | Área | Aplicação |
@@ -35,63 +46,61 @@ As rotinas de processamento e validação utilizam código e regras determiníst
 
 ## Projetos em destaque
 
-### [Radar Empresarial](https://github.com/GJFR71/radar-empresarial)
-**Dados públicos, integração e inteligência analítica**
+<table>
+  <tr>
+    <td width="220" valign="top">
+      <a href="https://github.com/GJFR71/radar-empresarial"><img src="https://raw.githubusercontent.com/GJFR71/radar-empresarial/main/assets/radar_empresarial.png" alt="Radar Empresarial" width="220"/></a>
+    </td>
+    <td valign="top">
+      <strong><a href="https://github.com/GJFR71/radar-empresarial">Radar Empresarial</a></strong>
+      <p><em>Dados públicos, integração e inteligência analítica</em></p>
+      <p>Pipeline que integra dados públicos fiscais e cadastrais por CNPJ, passando por ingestão, processamento em lotes, armazenamento em Parquet, validação, construção de tabelas analíticas, modelagem e consulta de indicadores. Os scores representam regras de priorização e a condição observada, não previsões de eventos futuros.</p>
+      <p><code>Python · DuckDB · Parquet · scikit-learn</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="220" valign="top">
+      <a href="https://github.com/GJFR71/sales-funnel-conversion-model"><img src="https://raw.githubusercontent.com/GJFR71/sales-funnel-conversion-model/main/assets/Imagem_Regressao.png" alt="Priorização Comercial por Probabilidade de Conversão (R1 → R2)" width="220"/></a>
+    </td>
+    <td valign="top">
+      <strong><a href="https://github.com/GJFR71/sales-funnel-conversion-model">Priorização Comercial por Probabilidade de Conversão (R1 → R2)</a></strong>
+      <p><em>Modelagem estatística aplicada ao desempenho comercial</em></p>
+      <p>Regressão logística para estimar a probabilidade de avanço entre etapas do funil e priorizar oportunidades. No conjunto de teste, <strong>88,8%</strong> na faixa de alta propensão avançaram, ante <strong>8,1%</strong> na faixa de baixa propensão, com AUC-ROC de <strong>0,88</strong>.</p>
+      <p><code>Python · pandas · scikit-learn · Regressão logística</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="220" valign="top">
+      <a href="https://github.com/GJFR71/frotaia-classificacao-frota"><img src="https://raw.githubusercontent.com/GJFR71/frotaia-classificacao-frota/main/assets/frotaia-capa.png" alt="FrotaIA — Classificação Inteligente de Conservação de Frota" width="220"/></a>
+    </td>
+    <td valign="top">
+      <strong><a href="https://github.com/GJFR71/frotaia-classificacao-frota">FrotaIA — Classificação Inteligente de Conservação de Frota</a></strong>
+      <p><em>Machine Learning e IA aplicada à gestão de recursos</em></p>
+      <p>Protótipo que combina critérios operacionais, Random Forest e IA generativa local para classificar a condição dos equipamentos e apoiar decisões de manutenção, uso e planejamento de recursos.</p>
+      <p><code>Python · Random Forest · Transformers</code></p>
+    </td>
+  </tr>
+</table>
 
-Pipeline que integra dados públicos fiscais e cadastrais por CNPJ, passando por ingestão, processamento em lotes, armazenamento em Parquet, validação, construção de tabelas analíticas, modelagem e consulta de indicadores. Os scores representam regras de priorização e a condição observada, não previsões de eventos futuros.
+### Outros trabalhos públicos
 
-`Python` · `DuckDB` · `Parquet` · `scikit-learn`
-
-### [Priorização Comercial por Probabilidade de Conversão (R1 → R2)](https://github.com/GJFR71/sales-funnel-conversion-model)
-**Modelagem estatística aplicada ao desempenho comercial**
-
-Regressão logística para estimar a probabilidade de avanço entre etapas do funil de vendas e apoiar a priorização das oportunidades. No conjunto de teste, a taxa de avanço foi de **88,8%** na faixa de alta propensão e **8,1%** na faixa de baixa propensão, com AUC-ROC de **0,88**.
-
-`Python` · `pandas` · `scikit-learn` · `Regressão logística`
-
-### [FrotaIA — Classificação Inteligente de Conservação de Frota](https://github.com/GJFR71/frotaia-classificacao-frota)
-**Machine Learning e IA aplicada à gestão de recursos**
-
-Protótipo que combina critérios operacionais, Random Forest e IA generativa local para classificar a condição dos equipamentos e apoiar decisões de manutenção, uso e planejamento de recursos.
-
-`Python` · `Random Forest` · `Transformers`
-
-### [Predição de Baixo Peso ao Nascer](https://github.com/GJFR71/predicao-baixo-peso-ao-nascer)
-**Estatística e Machine Learning aplicados à saúde**
-
-Comparação de modelos para identificar casos com maior risco de baixo peso ao nascer, considerando o impacto da escolha do ponto de corte e o equilíbrio entre sensibilidade e precisão.
-
-`R` · `Elastic Net` · `Random Forest` · `XGBoost` · `Quarto`
-
-### [Previsão de Demanda de Manutenção](https://github.com/GJFR71/Previsao_manutencao_motores)
-**Séries temporais aplicadas ao planejamento logístico**
-
-Comparação de modelos de previsão para estimar a demanda de serviços e subsidiar a alocação de recursos e o planejamento da manutenção.
-
-`R` · `ETS` · `Séries temporais`
-
-## Experiência recente com IA, automação e dados em produção
-
-- Desenvolvimento e implantação de agentes de Inteligência Artificial para coordenar automações, acompanhar execuções, interpretar resultados e apoiar o diagnóstico de falhas, com supervisão, rastreabilidade e controle de custos.
-- Desenvolvimento de rotinas automatizadas para coleta, tratamento, integração e atualização de bases de dados.
-- Processamento de grandes volumes de dados e preparação de bases analíticas para inteligência comercial.
-- Implantação de automações em ambiente Linux e Google Cloud, com Docker, agendamento, monitoramento e registros de execução.
-- Organização do armazenamento em nuvem, versionamento e validação das entregas.
-- Coordenação de rotinas independentes, com controle de execução, acompanhamento de resultados e notificações.
-
-Os projetos corporativos são mantidos em repositórios privados, respeitando a confidencialidade dos dados e processos internos.
+| Projeto | Aplicação |
+| --- | --- |
+| [**Predição de Baixo Peso ao Nascer**](https://github.com/GJFR71/predicao-baixo-peso-ao-nascer) | Estatística e Machine Learning aplicados à saúde. Comparação de modelos, avaliação da sensibilidade e precisão e seleção do ponto de corte. `R` · `Elastic Net` · `Random Forest` · `XGBoost` · [Relatório técnico](https://gjfr71.github.io/predicao-baixo-peso-ao-nascer/resultados/08_relatorio.html) |
+| [**Previsão de Demanda de Manutenção**](https://github.com/GJFR71/Previsao_manutencao_motores) | Séries temporais e comparação de modelos de previsão de serviços para apoiar o planejamento logístico e a alocação de recursos. `R` · `ETS` |
+| [**Ensino de Estatística na Educação de Jovens e Adultos**](https://github.com/GJFR71/Ensino_Estatistica_EJA) | Artigo publicado sobre práticas pedagógicas, inclusão, cidadania e aprendizagem da Estatística na EJA. [DOI](https://doi.org/10.69849/revistaft/cl10202504161850) |
 
 ## Ferramentas e tecnologias
 
 | Finalidade | Tecnologias |
 | --- | --- |
-| Análise e programação | Python, R, SQL, Jupyter |
-| Modelagem | scikit-learn, tidymodels, XGBoost |
-| Inteligência Artificial | OpenAI API, modelos de linguagem, Transformers, integração e orquestração de agentes |
-| Dados e processamento | pandas, DuckDB, Apache Parquet |
-| Visualização e comunicação | Power BI, Excel, Quarto |
-| Automação e infraestrutura | Linux, Docker, Google Cloud |
-| Versionamento e colaboração | Git, GitHub |
+| Análise e programação | ![Python](https://img.shields.io/badge/Python-334B5E?style=flat-square&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-334B5E?style=flat-square&logo=r&logoColor=white) · SQL · Jupyter |
+| Modelagem | scikit-learn · tidymodels · XGBoost |
+| Inteligência Artificial | OpenAI API · modelos de linguagem · Transformers · integração e orquestração de agentes |
+| Dados e processamento | pandas · DuckDB · Apache Parquet |
+| Visualização e comunicação | Power BI · Excel · Quarto |
+| Automação e infraestrutura | ![Linux](https://img.shields.io/badge/Linux-334B5E?style=flat-square&logo=linux&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-334B5E?style=flat-square&logo=docker&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-334B5E?style=flat-square&logo=googlecloud&logoColor=white) |
+| Versionamento e colaboração | ![Git](https://img.shields.io/badge/Git-334B5E?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-334B5E?style=flat-square&logo=github&logoColor=white) |
 
 ## Formação
 
