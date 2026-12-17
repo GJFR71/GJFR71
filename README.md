@@ -1,77 +1,97 @@
 <p align="center">
-  <img src="./Capa_Portfolio_Pessoal_2026.png" width="900" alt="Portfólio - Estatística, Data Science e Business Intelligence"/>
+  <img src="./Capa_Portfolio_Pessoal_2026.png" width="900" alt="Portfólio — Estatística, Ciência de Dados e Business Intelligence"/>
 </p>
 
-# Glaucio Jorge Ferreira Rosa | Estatístico
+# Glaucio Jorge Ferreira Rosa
 
-Trabalho com análise de dados para apoiar decisões de gestão. Uso Estatística e BI para entender o que explica um resultado, antecipar riscos e identificar onde vale concentrar recursos.
+**Estatístico | Cientista de Dados | CONRE 11357**
 
-Minha experiência em liderança, planejamento e gestão de recursos influencia as perguntas que faço aos dados. Quando um indicador muda, quero entender o que pode explicar a mudança e se há evidência suficiente para agir. Quando avalio uma previsão, considero o que se ganha ao acertar e quais são as consequências de errar.
+Transformo dados em informações úteis para a tomada de decisão, integrando Estatística, Ciência de Dados e tecnologia. Minha experiência em liderança, planejamento e gestão de recursos orienta minha atuação: compreender o problema, avaliar as evidências e desenvolver soluções que produzam resultados aplicáveis à gestão.
 
----
-
-# 📂 Projetos em destaque
-
-## 📈 [Priorização Comercial por Probabilidade de Conversão (R1 → R2)](https://github.com/GJFR71/sales-funnel-conversion-model)
-
-Usei regressão logística para estimar quais oportunidades tinham maior chance de avançar da primeira para a segunda reunião e ajudar o time comercial a priorizar o acompanhamento. No conjunto de teste, **88,8%** das oportunidades na faixa de alta propensão avançaram, ante **8,1%** na faixa de baixa propensão.
-
----
-
-## 🚚 [FrotaIA — Classificação Inteligente de Conservação de Frota](https://github.com/GJFR71/frotaia-classificacao-frota)
-
-Protótipo que classifica a condição dos equipamentos a partir de inspeções. A avaliação ajuda a priorizar a manutenção, planejar a compra de peças e identificar casos que podem exigir restrição de uso.
-
-**Técnicas:** Random Forest, regras de negócio, análise de erros, importância de variáveis, IA Generativa local e storytelling analítico.
-
----
-
-## 👶 [Predição de Baixo Peso ao Nascer](https://github.com/GJFR71/predicao-baixo-peso-ao-nascer)
-
-Projeto de análise preditiva aplicado a dados de saúde, com foco na identificação de gestantes com maior risco de ocorrência de baixo peso ao nascer.
-
-Comparei modelos e pontos de corte para avaliar quantos casos de risco poderiam ser identificados e como essa escolha afeta a quantidade de alertas.
-
-**Técnicas:** Elastic Net, Random Forest, XGBoost, Ridge, Lasso, ROC, Lift, criação de KPIs e ajuste estratégico do ponto de corte.
-
-📌 **Destaque:** integração entre modelagem estatística, avaliação preditiva e comunicação dos resultados para apoiar decisões em saúde pública.
-
----
+Atualmente, atuo com inteligência comercial, integração e automação de dados, análise estatística e desenvolvimento de soluções analíticas. Meu trabalho vai da coleta e validação das informações à modelagem, disponibilização dos dados e acompanhamento dos resultados.
 
 ## Áreas de atuação
 
-- **Estatística aplicada.** Investigo padrões e diferenças, estimo tendências e interpreto a incerteza dos resultados com métodos de inferência, regressão e séries temporais.
-- **Ciência de Dados e Machine Learning.** Desenvolvo e avalio modelos de previsão e classificação. Na escolha de um ponto de corte, considero o impacto de deixar um caso relevante passar e o custo de agir sobre um falso alerta.
-- **Business Intelligence.** Defino indicadores e desenvolvo painéis para acompanhar desempenho, localizar gargalos e apoiar decisões operacionais e comerciais.
+| Área | Aplicação |
+| --- | --- |
+| **Estatística aplicada** | Inferência, regressão, séries temporais, análise exploratória e interpretação da incerteza. |
+| **Ciência de Dados e Machine Learning** | Modelos preditivos, classificação, avaliação de desempenho e explicabilidade. |
+| **Business Intelligence** | Indicadores de desempenho, análise comercial, visualização e apoio à decisão. |
+| **Automação e integração de dados** | Coleta recorrente, tratamento de grandes bases, validação, construção de bases analíticas e atualização automatizada. |
+| **Inteligência Artificial aplicada** | Soluções que integram IA aos processos analíticos e operacionais, com supervisão, critérios de validação e foco em resultados. |
 
----
+## Projetos em destaque
 
-# 🎓 Formação e desenvolvimento
+### [Radar Empresarial](https://github.com/GJFR71/radar-empresarial)
+**Dados públicos, integração e inteligência analítica**
 
-* **Graduação em Estatística**
-* **Pós-graduação em Inteligência Artificial e Computacional**
-* **MBA em Inteligência Artificial aplicada a negócios**
+Pipeline que integra dados públicos fiscais e cadastrais por CNPJ, passando por ingestão, processamento em lotes, armazenamento em Parquet, validação, construção de tabelas analíticas, modelagem e consulta de indicadores. Os scores representam regras de priorização e a condição observada, não previsões de eventos futuros.
 
----
+`Python` · `DuckDB` · `Parquet` · `scikit-learn`
 
-# 🎯 Como trabalho com dados
+### [Priorização Comercial por Probabilidade de Conversão (R1 → R2)](https://github.com/GJFR71/sales-funnel-conversion-model)
+**Modelagem estatística aplicada ao desempenho comercial**
 
-1. **Defino a decisão.** Identifico quem vai usar a análise, qual ação está em jogo e quais critérios orientam a escolha.
-2. **Avalio os dados e as alternativas.** Verifico a qualidade das fontes, seleciono o método adequado e comparo os resultados com métricas ligadas ao problema.
-3. **Comunico as implicações.** Explico o que os resultados sustentam, onde há incerteza e quais indicadores podem acompanhar a decisão depois de implementada.
+Regressão logística para estimar a probabilidade de avanço entre etapas do funil de vendas e apoiar a priorização das oportunidades. No conjunto de teste, a taxa de avanço foi de **88,8%** na faixa de alta propensão e **8,1%** na faixa de baixa propensão, com AUC-ROC de **0,88**.
 
-Uso **R, Python, SQL, Power BI, Excel, Git/GitHub e Quarto** ao longo desse trabalho. A automação dá consistência à coleta e à atualização dos dados usados nas análises.
+`Python` · `pandas` · `scikit-learn` · `Regressão logística`
 
----
+### [FrotaIA — Classificação Inteligente de Conservação de Frota](https://github.com/GJFR71/frotaia-classificacao-frota)
+**Machine Learning e IA aplicada à gestão de recursos**
 
-# 📫 Contato
+Protótipo que combina critérios operacionais, Random Forest e IA generativa local para classificar a condição dos equipamentos e apoiar decisões de manutenção, uso e planejamento de recursos.
 
-🌐 [Portfólio pessoal](https://gjfr71.github.io/Perfil-Pessoal-Glaucio/perfil.html)
-💼 [LinkedIn](https://www.linkedin.com/in/glaucio-rosa/)
-📧 [glauciojorge@uol.com.br](mailto:glauciojorge@uol.com.br)
+`Python` · `Random Forest` · `Transformers`
 
----
+### [Predição de Baixo Peso ao Nascer](https://github.com/GJFR71/predicao-baixo-peso-ao-nascer)
+**Estatística e Machine Learning aplicados à saúde**
 
-> **“Sem dados, você é apenas mais uma pessoa com uma opinião.”**
-> — W. Edwards Deming
+Comparação de modelos para identificar casos com maior risco de baixo peso ao nascer, considerando o impacto da escolha do ponto de corte e o equilíbrio entre sensibilidade e precisão.
 
+`R` · `Elastic Net` · `Random Forest` · `XGBoost` · `Quarto`
+
+### [Previsão de Demanda de Manutenção](https://github.com/GJFR71/Previsao_manutencao_motores)
+**Séries temporais aplicadas ao planejamento logístico**
+
+Comparação de modelos de previsão para estimar a demanda de serviços e subsidiar a alocação de recursos e o planejamento da manutenção.
+
+`R` · `ETS` · `Séries temporais`
+
+## Experiência recente com automação e dados em produção
+
+- Desenvolvimento de rotinas automatizadas para coleta, tratamento, integração e atualização de bases de dados.
+- Processamento de grandes volumes de dados e preparação de bases analíticas para inteligência comercial.
+- Implantação de automações em ambiente Linux e Google Cloud, com Docker, agendamento, monitoramento e registros de execução.
+- Organização do armazenamento em nuvem, versionamento e validação das entregas.
+- Coordenação de rotinas independentes, com controle de execução, acompanhamento de resultados e notificações.
+
+Os projetos corporativos são mantidos em repositórios privados, respeitando a confidencialidade dos dados e processos internos.
+
+## Ferramentas e tecnologias
+
+| Finalidade | Tecnologias |
+| --- | --- |
+| Análise e programação | Python, R, SQL, Jupyter |
+| Modelagem | scikit-learn, tidymodels, XGBoost |
+| Dados e processamento | pandas, DuckDB, Apache Parquet |
+| Visualização e comunicação | Power BI, Excel, Quarto |
+| Automação e infraestrutura | Linux, Docker, Google Cloud |
+| Versionamento e colaboração | Git, GitHub |
+
+## Formação
+
+- Bacharelado em Estatística — Universidade Federal de Santa Maria (UFSM)
+- Pós-graduação em Inteligência Artificial e Computacional — Universidade Federal de Viçosa (UFV)
+- MBA em Inteligência Artificial para Negócios — Faculdade Exame
+- Licenciatura em Matemática
+- Formação em Fisioterapia
+
+## Como trabalho
+
+1. **Compreender a decisão:** identificar o problema, o usuário da informação e os critérios que orientam a escolha.
+2. **Construir uma solução confiável:** avaliar fontes e qualidade dos dados, selecionar métodos, validar resultados e documentar o processo.
+3. **Transformar análise em ação:** comunicar evidências e limitações, automatizar processos quando necessário e acompanhar indicadores de resultado.
+
+## Contato
+
+[Portfólio pessoal](https://gjfr71.github.io/Perfil-Pessoal-Glaucio/perfil.html) · [LinkedIn](https://www.linkedin.com/in/glaucio-rosa/) · [E-mail](mailto:glauciojorge@uol.com.br)
