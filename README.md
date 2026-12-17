@@ -4,11 +4,11 @@
 
 # Glaucio Jorge Ferreira Rosa
 
-**Estatístico | Cientista de Dados | CONRE 11357**
+**Estatístico | Cientista de Dados | Inteligência Artificial aplicada | CONRE 11357**
 
-Transformo dados em informações úteis para a tomada de decisão, integrando Estatística, Ciência de Dados e tecnologia. Minha experiência em liderança, planejamento e gestão de recursos orienta minha atuação: compreender o problema, avaliar as evidências e desenvolver soluções que produzam resultados aplicáveis à gestão.
+Transformo dados em informações úteis para a tomada de decisão, integrando Estatística, Ciência de Dados e Inteligência Artificial. Minha experiência em liderança, planejamento e gestão de recursos orienta minha atuação: compreender o problema, avaliar as evidências e desenvolver soluções que produzam resultados aplicáveis à gestão.
 
-Atualmente, atuo com inteligência comercial, integração e automação de dados, análise estatística e desenvolvimento de soluções analíticas. Meu trabalho vai da coleta e validação das informações à modelagem, disponibilização dos dados e acompanhamento dos resultados.
+Atualmente, atuo com inteligência comercial, integração e automação de dados, análise estatística e desenvolvimento de soluções que aplicam Inteligência Artificial a processos de negócio. Meu trabalho vai da coleta e validação das informações à modelagem, disponibilização dos dados e acompanhamento dos resultados.
 
 ## Áreas de atuação
 
@@ -18,7 +18,20 @@ Atualmente, atuo com inteligência comercial, integração e automação de dado
 | **Ciência de Dados e Machine Learning** | Modelos preditivos, classificação, avaliação de desempenho e explicabilidade. |
 | **Business Intelligence** | Indicadores de desempenho, análise comercial, visualização e apoio à decisão. |
 | **Automação e integração de dados** | Coleta recorrente, tratamento de grandes bases, validação, construção de bases analíticas e atualização automatizada. |
-| **Inteligência Artificial aplicada** | Soluções que integram IA aos processos analíticos e operacionais, com supervisão, critérios de validação e foco em resultados. |
+| **Inteligência Artificial aplicada** | IA generativa, integração de modelos de linguagem, agentes com execução supervisionada e soluções inteligentes de apoio à decisão. |
+
+## Aplicações de Inteligência Artificial
+
+Uso a IA como parte de soluções completas, combinando modelos estatísticos, regras de negócio, automações e mecanismos de validação. O foco é transformar problemas reais em aplicações úteis, confiáveis e mensuráveis.
+
+| Aplicação | O que desenvolvo |
+| --- | --- |
+| **Machine Learning** | Modelos de classificação, previsão, estimativa de probabilidades e priorização de oportunidades. |
+| **IA generativa** | Explicações gerenciais de resultados analíticos, síntese de informações e apoio à interpretação de indicadores, com modelos de linguagem locais ou integrados por API. |
+| **Agentes e orquestração de automações** | Coordenação de tarefas, acompanhamento de execuções, interpretação de resultados operacionais e geração de notificações, com supervisão e controle de custos. |
+| **Desenvolvimento assistido por IA** | Planejamento de soluções, apoio à implementação de código, análise de erros, testes e documentação de processos. |
+
+As rotinas de processamento e validação utilizam código e regras determinísticas onde necessário. A IA complementa essas etapas, com controles de execução e revisão humana quando a decisão exige supervisão.
 
 ## Projetos em destaque
 
@@ -73,6 +86,7 @@ Os projetos corporativos são mantidos em repositórios privados, respeitando a 
 | --- | --- |
 | Análise e programação | Python, R, SQL, Jupyter |
 | Modelagem | scikit-learn, tidymodels, XGBoost |
+| Inteligência Artificial | OpenAI API, modelos de linguagem, Transformers, integração e orquestração de agentes |
 | Dados e processamento | pandas, DuckDB, Apache Parquet |
 | Visualização e comunicação | Power BI, Excel, Quarto |
 | Automação e infraestrutura | Linux, Docker, Google Cloud |
@@ -80,6 +94,7 @@ Os projetos corporativos são mantidos em repositórios privados, respeitando a 
 
 ## Formação
 
+- Mestrado Profissional em Ciências Militares, com ênfase em Gestão Operacional — Escola de Aperfeiçoamento de Oficiais (EsAO), 2002
 - Bacharelado em Estatística — Universidade Federal de Santa Maria (UFSM)
 - Pós-graduação em Inteligência Artificial e Computacional — Universidade Federal de Viçosa (UFV)
 - MBA em Inteligência Artificial para Negócios — Faculdade Exame
