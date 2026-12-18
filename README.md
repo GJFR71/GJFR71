@@ -6,6 +6,8 @@
 
 **Estatístico | Cientista de Dados | Inteligência Artificial aplicada | CONRE 11357**
 
+[**Meus repositórios (GitHub)**](https://github.com/repos) · [**Projetos públicos**](https://github.com/GJFR71?tab=repositories&type=public)
+
 Transformo dados em informações úteis para a tomada de decisão, integrando Estatística, Ciência de Dados e Inteligência Artificial. Minha experiência em liderança, planejamento e gestão de recursos orienta minha atuação: compreender o problema, avaliar as evidências e desenvolver soluções que produzam resultados aplicáveis à gestão.
 
 Atualmente, atuo com inteligência comercial, integração e automação de dados, análise estatística e desenvolvimento de soluções que aplicam Inteligência Artificial a processos de negócio. Meu trabalho vai da coleta e validação das informações à modelagem, disponibilização dos dados e acompanhamento dos resultados.
